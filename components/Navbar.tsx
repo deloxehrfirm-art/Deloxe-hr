@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Menu, X, ChevronRight, ChevronDown, BookOpen, Info } from 'lucide-react';
+import { Menu, X, ChevronRight, ChevronDown, BookOpen, Info, Gift } from 'lucide-react';
 import Link from 'next/link';
 import { useCurrency } from '@/lib/CurrencyContext';
 
@@ -19,6 +19,12 @@ const resourceLinks = [
     href: '/blog',
     description: 'Articles, insights, and industry news',
     icon: BookOpen,
+  },
+  {
+    name: 'Refer Intern Program',
+    href: '/resources/refer-intern',
+    description: 'Earn up to $4.00 per referred intern registration',
+    icon: Gift,
   },
   {
     name: 'About Us',
